@@ -16,6 +16,20 @@
 
 單檔 Python 3（純標準函式庫 + `tkinter`，免安裝第三方套件）的 **osu! 本機譜面管理與自動同步工具**，相容 **osu!stable** 與 **osu!lazer**。
 
+> [!TIP]
+> **不想自己研究設定？直接丟給 AI 教你用！**
+> 您可以直接把這份 `README.md`（或同時附上 `TECHNICAL.md` / `osu_map_sync.py`）貼給 Gemini、ChatGPT 或 Claude，並複製下方任一種提問範本：
+> - **新手保姆模式（一步步帶設定）**：
+>   ```text
+>   這是一個 osu! 譜面管理同步工具的說明書（附上 README.md / TECHNICAL.md）。請用最白話的繁體中文當我的新手助教，每次只給我「一個步驟」並等我回報完成，依序帶我：1) 確認 Python 環境與啟動、2) 申請 osu! 官方 API v2 唯讀金鑰、3) 依我的遊玩模式設定第一組篩選方案。
+>   ```
+> - **快速上手模式（3 分鐘直接開跑）**：
+>   ```text
+>   請閱讀這份 README.md（與 TECHNICAL.md），用繁體中文幫我整理「3 分鐘快速啟動清單」，包含啟動方式、osu! 官方 API v2 金鑰貼入位置，以及適合我（例如：osu!mania 4K、6★ 以上）的推薦初始設定參數。
+>   ```
+>
+> 若想讓 AI 或工程師深入了解內部架構、JSON 欄位與 API 端點規格，請參閱 **[TECHNICAL.md](./TECHNICAL.md)**。
+
 ### 功能一覽（v3.5.1）
 
 #### 1. 譜面篩選與同步
@@ -98,6 +112,20 @@ pythonw "C:\YourFolder\osu_map_sync.py" --auto
 > **AI Product Notice**: This project is an **AI-collaborative / Vibe Coding AI product**. Product requirements and real-machine acceptance testing are directed by a non-CS developer (Lzchi), while the code is generated and iteratively refined by AI. Please read the disclaimer below before use.
 
 A single-file Python 3 (**zero external dependencies**, stdlib + `tkinter`) **local osu! beatmap library manager and automatic sync tool** compatible with **osu!stable** and **osu!lazer**.
+
+> [!TIP]
+> **Want an AI to walk you through setup? Paste this README to an AI!**
+> Share this `README.md` (and optionally `TECHNICAL.md` or `osu_map_sync.py`) with Gemini, ChatGPT, or Claude, and copy either prompt below:
+> - **Step-by-Step Beginner Mode (guided one step at a time)**:
+>   ```text
+>   Here is the documentation for a local osu! beatmap sync tool (README.md / TECHNICAL.md). Please act as a friendly beginner tutor: give me ONLY ONE step at a time and wait for my confirmation before moving on. Guide me through: 1) checking Python & launching the app, 2) creating free read-only osu! API v2 keys, and 3) setting up my first filter preset.
+>   ```
+> - **3-Minute Quick Start Mode (concise setup + recommended settings)**:
+>   ```text
+>   Please read this README.md (and TECHNICAL.md) and give me a 3-minute quick-start checklist, including how to launch the app, where to paste osu! API v2 keys, and recommended filter settings for my mode (e.g., osu!mania 4K, 6★+).
+>   ```
+>
+> For full internal architecture, file schemas, and API specifications (for AI assistants or developers), see **[TECHNICAL.md](./TECHNICAL.md)**.
 
 ### Feature Reference (v3.5.1)
 
